@@ -1,0 +1,24 @@
+# Default graph: directed, non-negative weights.
+# Format: DIRECTED true|false, then VERTICES, then EDGES (source target weight).
+DIRECTED true
+VERTICES
+A
+B
+C
+D
+E
+F
+G
+EDGES
+A B 4
+A C 2
+B D 5
+B E 10
+C B 1
+C D 8
+C E 7
+D E 2
+D F 6
+E F 3
+F G 2
+E G 8
